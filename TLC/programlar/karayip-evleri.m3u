@@ -5,6 +5,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3011
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301131&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 17. Sezon 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301128&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 17. Sezon 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301127&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 17. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301126&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 17. Sezon 5. Bölüm
@@ -175,3 +177,9 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2404
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_240497&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 1. Sezon 5. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_240496&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 1. Sezon 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_240495&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 1. Sezon 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_240494&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 1. Sezon 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_240492&SecretKey=NtvApiSecret2014*
