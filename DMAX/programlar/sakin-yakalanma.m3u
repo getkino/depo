@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/0d270965-c31e-4e3a-91e1-f2756bce5663.jpg" group-title="SAKIN YAKALANMA",SAKIN YAKALANMA - 1. Sezon 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=27&ReferenceId=EHD_386931&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/0d270965-c31e-4e3a-91e1-f2756bce5663.jpg" group-title="SAKIN YAKALANMA",SAKIN YAKALANMA - 1. Sezon 7. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=27&ReferenceId=EHD_386930&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/0d270965-c31e-4e3a-91e1-f2756bce5663.jpg" group-title="SAKIN YAKALANMA",SAKIN YAKALANMA - 1. Sezon 6. Bölüm
