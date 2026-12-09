@@ -83,6 +83,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3289
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_328970&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6e4fd7e6-a9eb-493b-8d6e-121f1011a0ac.jpg" group-title="100 Günde Rüya Ev",100 Günde Rüya Ev - 2. Sezon 4. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_328969&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6e4fd7e6-a9eb-493b-8d6e-121f1011a0ac.jpg" group-title="100 Günde Rüya Ev",100 Günde Rüya Ev - 2. Sezon 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_328968&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6e4fd7e6-a9eb-493b-8d6e-121f1011a0ac.jpg" group-title="100 Günde Rüya Ev",100 Günde Rüya Ev - 2. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_328967&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6e4fd7e6-a9eb-493b-8d6e-121f1011a0ac.jpg" group-title="100 Günde Rüya Ev",100 Günde Rüya Ev - 2. Sezon 1. Bölüm
@@ -541,12 +543,16 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3116
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_311615&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 17. Sezon 3. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_311614&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 17. Sezon 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_311613&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 17. Sezon 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_311612&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 16. Sezon 12. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_331106&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 16. Sezon 11. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_331105&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 16. Sezon 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_331104&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 16. Sezon 9. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_331103&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/f97cd75d-4bcb-47f5-8bf4-987205284be3.jpg" group-title="Ada Hayatı",Ada Hayatı - 16. Sezon 8. Bölüm
@@ -1805,8 +1811,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_5760
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_576085&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/a2ce8dd8-f1d0-46f5-a8a4-a251d5114d93.jpg" group-title="Amerika'nın En Çirkin Evleri",Amerika'nın En Çirkin Evleri - 4. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_424405&SecretKey=NtvApiSecret2014*
-#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/a2ce8dd8-f1d0-46f5-a8a4-a251d5114d93.jpg" group-title="Amerika'nın En Çirkin Evleri",Amerika'nın En Çirkin Evleri - 4. Sezon 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_424404&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/a2ce8dd8-f1d0-46f5-a8a4-a251d5114d93.jpg" group-title="Amerika'nın En Çirkin Evleri",Amerika'nın En Çirkin Evleri - 4. Sezon 4. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_424403&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/a2ce8dd8-f1d0-46f5-a8a4-a251d5114d93.jpg" group-title="Amerika'nın En Çirkin Evleri",Amerika'nın En Çirkin Evleri - 4. Sezon 3. Bölüm
@@ -1963,6 +1967,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2964
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_296469&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/97b8bbfc-6144-40eb-9e13-32c2d958a97d.jpg" group-title="Amerikan Canavarı",Amerikan Canavarı - 6. Sezon 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_296468&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/97b8bbfc-6144-40eb-9e13-32c2d958a97d.jpg" group-title="Amerikan Canavarı",Amerikan Canavarı - 4. Sezon 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_246918&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/97b8bbfc-6144-40eb-9e13-32c2d958a97d.jpg" group-title="Amerikan Canavarı",Amerikan Canavarı - 4. Sezon 10. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_246917&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/97b8bbfc-6144-40eb-9e13-32c2d958a97d.jpg" group-title="Amerikan Canavarı",Amerikan Canavarı - 4. Sezon 9. Bölüm
@@ -2409,8 +2415,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2679
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_267912&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/48c39b77-24df-433b-8201-d092a4af59b6.jpg" group-title="Belalı Cildim",Belalı Cildim - 1. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_267911&SecretKey=NtvApiSecret2014*
-#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/48c39b77-24df-433b-8201-d092a4af59b6.jpg" group-title="Belalı Cildim",Belalı Cildim - 1. Sezon 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_267910&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/59ecb851-5101-4664-bd05-0dce0a71df85.jpg" group-title="Ben Kiminle Evlenmişim",Ben Kiminle Evlenmişim - 7. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_452712&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/59ecb851-5101-4664-bd05-0dce0a71df85.jpg" group-title="Ben Kiminle Evlenmişim",Ben Kiminle Evlenmişim - 7. Sezon 5. Bölüm
@@ -4137,6 +4141,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2432
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243250&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 66. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243249&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 66. Sezon 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243248&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 13. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243300&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 12. Bölüm
@@ -4145,6 +4151,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2432
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243298&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 10. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243297&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243296&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_243295&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/5b8f94db-26dd-4b1d-85bc-e7f2a07a4435.jpg" group-title="Emlak Avcıları",Emlak Avcıları - 65. Sezon 7. Bölüm
@@ -5715,6 +5723,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3847
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_384724&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/8a8c695c-4445-48a8-9906-ad842cefb525.jpg" group-title="Evimi Kurtar",Evimi Kurtar - 1. Sezon 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_384723&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6fba54ee-2923-4bbc-a724-b17b263f4c9d.jpg" group-title="Evliliğe 90 Gün",Evliliğe 90 Gün - 12. Sezon 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_622446&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6fba54ee-2923-4bbc-a724-b17b263f4c9d.jpg" group-title="Evliliğe 90 Gün",Evliliğe 90 Gün - 12. Sezon 5. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_622445&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/6fba54ee-2923-4bbc-a724-b17b263f4c9d.jpg" group-title="Evliliğe 90 Gün",Evliliğe 90 Gün - 12. Sezon 4. Bölüm
@@ -8703,6 +8713,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3011
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301108&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 16. Sezon 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301107&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301106&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 13. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301105&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 12. Bölüm
@@ -8711,6 +8723,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3011
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301103&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 10. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301102&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301101&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_301100&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/d6575157-cb15-47b0-a312-fbaf41d186c4.jpg" group-title="Karayip Evleri",Karayip Evleri - 15. Sezon 6. Bölüm
@@ -9123,6 +9137,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_1784
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_178398&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7b35e037-128b-4432-a54f-9ea61be1ffdd.jpg" group-title="Kötülük Peşinde",Kötülük Peşinde - 2. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_178397&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7b35e037-128b-4432-a54f-9ea61be1ffdd.jpg" group-title="Kötülük Peşinde",Kötülük Peşinde - 2. Sezon 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_178396&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7b35e037-128b-4432-a54f-9ea61be1ffdd.jpg" group-title="Kötülük Peşinde",Kötülük Peşinde - 1. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_149278&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7b35e037-128b-4432-a54f-9ea61be1ffdd.jpg" group-title="Kötülük Peşinde",Kötülük Peşinde - 1. Sezon 2. Bölüm
@@ -11235,8 +11251,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2565
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_256552&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/2ba1d034-ad10-4cc2-bd87-d45938d10581.jpg" group-title="New York Evleri",New York Evleri - 7. Sezon 13. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_248456&SecretKey=NtvApiSecret2014*
-#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/2ba1d034-ad10-4cc2-bd87-d45938d10581.jpg" group-title="New York Evleri",New York Evleri - 7. Sezon 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_248455&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/2ba1d034-ad10-4cc2-bd87-d45938d10581.jpg" group-title="New York Evleri",New York Evleri - 7. Sezon 11. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_248454&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/2ba1d034-ad10-4cc2-bd87-d45938d10581.jpg" group-title="New York Evleri",New York Evleri - 7. Sezon 10. Bölüm
@@ -12149,8 +12163,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2752
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275276&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 8. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275275&SecretKey=NtvApiSecret2014*
-#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275274&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275273&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 5. Bölüm
@@ -12159,8 +12171,6 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2752
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275271&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 3. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275270&SecretKey=NtvApiSecret2014*
-#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275269&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 8. Sezon 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_275268&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/af7d0385-45ba-49df-8311-d77192741e2b.jpg" group-title="Rüya Gibi Evler",Rüya Gibi Evler - 7. Sezon 19. Bölüm
@@ -12959,12 +12969,16 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_3234
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_323495&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 6. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_323494&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_304872&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 4. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_304871&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 3. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_304870&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_304869&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 2. Sezon 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_304868&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 1. Sezon 11. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_242082&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/7c2303ca-27dc-401d-9e4d-31b1cd6e24bc.jpg" group-title="Şikago Evleri",Şikago Evleri - 1. Sezon 10. Bölüm
@@ -13117,6 +13131,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_2562
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_256243&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/bfd6c3e3-62a4-4902-896f-ca2a21c49f6e.jpg" group-title="Talihimdeki Ev",Talihimdeki Ev - 4. Sezon 4. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_256242&SecretKey=NtvApiSecret2014*
+#EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/bfd6c3e3-62a4-4902-896f-ca2a21c49f6e.jpg" group-title="Talihimdeki Ev",Talihimdeki Ev - 4. Sezon 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_256241&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/bfd6c3e3-62a4-4902-896f-ca2a21c49f6e.jpg" group-title="Talihimdeki Ev",Talihimdeki Ev - 4. Sezon 2. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=20&ReferenceId=EHD_256240&SecretKey=NtvApiSecret2014*
 #EXTINF:-1 tvg-logo="https://img-tlctv1.mncdn.com/mnresize/200/-/upload/files/bfd6c3e3-62a4-4902-896f-ca2a21c49f6e.jpg" group-title="Talihimdeki Ev",Talihimdeki Ev - 4. Sezon 1. Bölüm
